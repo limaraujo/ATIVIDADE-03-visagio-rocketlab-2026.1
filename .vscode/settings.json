@@ -1,0 +1,9 @@
+{
+  "code-runner.runInTerminal": true,
+  "code-runner.executorMap": {
+    "python": "wsl -e bash -lc \"cd $(wslpath '$dir') && .venv/bin/python3 -u '$fileName'\""
+  },
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/.venv/lib/python3.12/site-packages"
+  ]
+}

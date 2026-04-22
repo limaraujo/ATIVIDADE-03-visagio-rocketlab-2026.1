@@ -1,0 +1,13 @@
+{
+  "include": [
+    "main.py",
+    "app",
+    "tests"
+  ],
+  "extraPaths": [
+    ".venv/lib/python3.12/site-packages",
+    ".venv/Lib/site-packages"
+  ],
+  "venvPath": ".",
+  "venv": ".venv"
+}
